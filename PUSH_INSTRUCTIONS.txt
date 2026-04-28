@@ -1,0 +1,51 @@
+【Codex 命令学习系统 - GitHub 推送】
+
+由于当前环境限制，请在你的 PowerShell 或 Terminal 中手动执行以下命令：
+
+=============================================
+在 PowerShell 中执行（推荐）
+=============================================
+
+cd "D:\code\manager_angent\codex_invoke_hooker"
+
+# 1. 初始化 Git
+git init
+
+# 2. 配置 Git 用户
+git config user.email "buend@example.com"
+git config user.name "buend"
+
+# 3. 添加所有文件
+git add -A
+
+# 4. 创建初始提交
+git commit -m "Release: Clean up and prepare for GitHub"
+
+# 5. 创建 GitHub 仓库并推送（一步完成）
+gh repo create codex-invoke-hooker `
+    --public `
+    --source=. `
+    --remote=origin `
+    --push `
+    --description "Codex command learning capture system with deduplication and auto-generated docs"
+
+=============================================
+或者运行 PowerShell 脚本
+=============================================
+
+D:\code\manager_angent\codex_invoke_hooker\execute_push.ps1
+
+=============================================
+完成后
+=============================================
+
+仓库地址: https://github.com/buend/codex-invoke-hooker
+
+项目包含：
+- capture_hook.py - Hook 脚本（448 行）
+- replay_sessions.py - 会话回溯（180 行）
+- config.toml - 配置文件
+- install.py / uninstall.py - 安装脚本
+- learned_commands/ - 5 个学习文档（已含示例）
+- README.md, DEPLOYMENT.md 等 7 个文档
+- .gitignore - Git 忽略规则

@@ -1,0 +1,24 @@
+# codex_invoke_hooker 配置文件
+
+[capture]
+# C策略：队列积累多少条新命令时，在下次用户提问时自动注入处理指令
+auto_explain_threshold = 5
+
+# B策略：Stop 时如果队列非空，是否 block 让 codex 先处理
+block_on_stop = true
+
+# 学习文档输出目录（绝对路径）
+output_dir = "D:\\code\\manager_angent\\codex_invoke_hooker\\learned_commands"
+
+# 待处理队列文件路径
+queue_file = "D:\\code\\manager_angent\\codex_invoke_hooker\\queue.json"
+
+# 去重数据库路径
+dedup_db = "D:\\code\\manager_angent\\codex_invoke_hooker\\dedup.db"
+
+[capture.filters]
+# 忽略这些 tool_name（不捕获），例如 ["Read", "Write"]
+ignore_tools = []
+
+# 只捕获这些 tool_name（空列表表示捕获全部）
+only_tools = []

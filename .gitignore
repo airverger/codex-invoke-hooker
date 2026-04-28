@@ -1,0 +1,46 @@
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime
+queue.json
+dedup.db
+*.db
+.tmp/
+
+# Testing & Logs
+test_*.py
+run_test.py
+*_test.py
+*test.txt
+install_log.txt
+*.log
+
+# Temporary scripts
+*_install.py
+diagnose_and_install.py
+check_install.py
+execute_install.py
+setup_codex_hooks.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive
+.env
+*.key
+*.pem
+credentials.json
+secrets.json
